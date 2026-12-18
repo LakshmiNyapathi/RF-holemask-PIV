@@ -3,9 +3,6 @@
 Random-forest hole detection and PIV with hole masking on phase-contrast
 time-lapse movies of epithelial monolayers.
 
-Companion code for:
-> *[paper citation here once accepted]*
-> Journal of Imaging, 2026.
 
 ## Contents
 
