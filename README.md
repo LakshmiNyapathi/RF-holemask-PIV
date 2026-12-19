@@ -79,10 +79,6 @@ Set `'rf_labels_prefix': 'mylab'` in your dataset config and run §9b. The
 retrained model saves as `hole_detector_rf_mylab.pkl` without
 overwriting the original.
 
-## Citation
-
-> *[full citation once published]*
-
 ## License
 
 MIT — see the [LICENSE](LICENSE) file.
