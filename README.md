@@ -2,7 +2,7 @@
 
 Random-forest hole detection and PIV with hole masking on phase-contrast
 time-lapse movies of epithelial monolayers.
-
+https://doi.org/10.5281/zenodo.25429755 link to zenodo repository 
 
 ## Contents
 
@@ -12,6 +12,7 @@ time-lapse movies of epithelial monolayers.
 - `hole_detector_rf_zeiss.pkl` — Zeiss-specific model, retrained on top of the Nikon base with additional Zeiss labels
 - `rf_labels_X_zeiss.npy`, `rf_labels_y_zeiss.npy` — the Zeiss training labels
 - `LICENSE`, `README.md`
+- The pkl and.npy training files can be found on the Zenodo link https://doi.org/10.5281/zenodo.25429755
 
 ## Setup
 
