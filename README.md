@@ -2,17 +2,22 @@
 
 Random-forest hole detection and PIV with hole masking on phase-contrast
 time-lapse movies of epithelial monolayers.
-https://doi.org/10.5281/zenodo.25429755 link to zenodo repository 
+
+> **Pre-trained models and training labels are archived on Zenodo:**
+> [10.5281/zenodo.25429755](https://doi.org/10.5281/zenodo.25429755)
+> Download them before running the notebook (see Contents below).
 
 ## Contents
 
+**In this repo:**
 - `piv_pipeline.ipynb` — the analysis notebook
-- `hole_detector_rf.pkl` — pre-trained random-forest hole detector (trained on Nikon spinning-disk MDCK monolayers)
+- `README.md`, `LICENSE`
+
+**On [Zenodo](https://doi.org/10.5281/zenodo.25429755)** (large files, download before running the notebook and place next to `piv_pipeline.ipynb`):
+- `hole_detector_rf.pkl` — pre-trained random-forest hole detector (Nikon spinning-disk MDCK monolayers)
 - `rf_labels_X.npy`, `rf_labels_y.npy` — hand-drawn pixel labels used to train the Nikon model
 - `hole_detector_rf_zeiss.pkl` — Zeiss-specific model, retrained on top of the Nikon base with additional Zeiss labels
 - `rf_labels_X_zeiss.npy`, `rf_labels_y_zeiss.npy` — the Zeiss training labels
-- `LICENSE`, `README.md`
-- The pkl and.npy training files can be found on the Zenodo link https://doi.org/10.5281/zenodo.25429755
 
 ## Setup
 
@@ -79,6 +84,15 @@ piv_results/<ACTIVE_DATASET>/
 Set `'rf_labels_prefix': 'mylab'` in your dataset config and run §9b. The
 retrained model saves as `hole_detector_rf_mylab.pkl` without
 overwriting the original.
+
+## Citation
+
+If you use this code or the models, please cite:
+
+> *[paper citation here once accepted]*
+
+The models and training data are archived on Zenodo:
+[10.5281/zenodo.25429755](https://doi.org/10.5281/zenodo.25429755)
 
 ## License
 
